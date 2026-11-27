@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan – The Open World",
+  "description": "A cinematic, family-friendly 3D Pakistani open-world adventure game featuring realistic facial animations, diverse provinces and villages, cultural exploration, bilingual Urdu/English support, real-time multiplayer, and a built-in healthy gaming wellness system.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
